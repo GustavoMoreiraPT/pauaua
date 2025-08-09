@@ -1,0 +1,61 @@
+# Node dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+
+# Build output
+.next/
+out/
+dist/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Prisma
+prisma/*.db
+prisma/migrations/*/dev.db-journal
+prisma/migrations/*/dev.db
+
+# Docker
+# Ignore DB data volume if mounted locally
+pgdata/
+docker-data/
+
+# Logs
+*.log
+logs
+*.log.*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Mac/Windows system files
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
+.history/
+
+# Cache
+.cache/
+.next/cache/
+*.tsbuildinfo
+
+# Temporary files
+tmp/
+temp/
+
+# Prisma Studio
+prisma/studio/
+
+# Redis dump file
+dump.rdb
